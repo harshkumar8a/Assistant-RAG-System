@@ -1,0 +1,11 @@
+{
+  "c6d3eaad36ee4493a56a13b7b0bb956b939a41414901ff63cd13bdbb1e12a7fb": {
+    "path": "data\\raw_pdfs\\ai2.pdf",
+    "status": "embedded",
+    "metadata": {
+      "num_chunks": 7,
+      "num_parents": 2,
+      "processed_at": "2026-06-09 11:16:28"
+    }
+  }
+}
