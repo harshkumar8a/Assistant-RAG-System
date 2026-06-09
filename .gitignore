@@ -10,3 +10,5 @@ wheels/
 .venv
 .env 
 template.py
+data/chroma_db
+data/processed_log.json
