@@ -1,0 +1,122 @@
+[
+  {
+    "query": "What is AI engineering?",
+    "relevant_doc_ids": ["aiDesign.pdf"],
+    "expected_answer": "The process of building applications on top of foundation models.",
+    "context": "The book defines AI engineering as building applications using readily available foundation models instead of training models from scratch."
+  },
+  {
+    "query": "What are foundation models?",
+    "relevant_doc_ids": ["aiDesign.pdf"],
+    "expected_answer": "Large-scale models that can be adapted to many downstream tasks.",
+    "context": "Foundation models serve as the base for various AI applications through prompting, RAG, and finetuning."
+  },
+  {
+    "query": "How does AI engineering differ from ML engineering?",
+    "relevant_doc_ids": ["aiDesign.pdf"],
+    "expected_answer": "AI engineering focuses on adapting foundation models, while ML engineering often focuses on training task-specific models.",
+    "context": "The book contrasts traditional machine learning workflows with foundation-model-based application development."
+  },
+  {
+    "query": "What is a language model?",
+    "relevant_doc_ids": ["aiDesign.pdf"],
+    "expected_answer": "A model that predicts tokens based on context.",
+    "context": "Language models encode statistical information about language and predict likely next tokens."
+  },
+  {
+    "query": "What is tokenization?",
+    "relevant_doc_ids": ["aiDesign.pdf"],
+    "expected_answer": "The process of breaking text into tokens.",
+    "context": "Models convert text into tokens before processing them."
+  },
+  {
+    "query": "What is self-supervised learning?",
+    "relevant_doc_ids": ["aiDesign.pdf"],
+    "expected_answer": "A learning approach where labels are inferred from the input data itself.",
+    "context": "Language models can learn from large amounts of unlabeled text using self-supervision."
+  },
+  {
+    "query": "What is an autoregressive language model?",
+    "relevant_doc_ids": ["aiDesign.pdf"],
+    "expected_answer": "A model trained to predict the next token using previous tokens.",
+    "context": "Autoregressive models generate text one token at a time."
+  },
+  {
+    "query": "What is a masked language model?",
+    "relevant_doc_ids": ["aiDesign.pdf"],
+    "expected_answer": "A model trained to predict missing tokens using surrounding context.",
+    "context": "Models like BERT use masked token prediction during training."
+  },
+  {
+    "query": "Why are foundation models considered general-purpose?",
+    "relevant_doc_ids": ["aiDesign.pdf"],
+    "expected_answer": "They can perform a wide variety of tasks without task-specific training.",
+    "context": "Foundation models support translation, summarization, coding, classification, and more."
+  },
+  {
+    "query": "What are the three common model adaptation techniques?",
+    "relevant_doc_ids": ["aiDesign.pdf"],
+    "expected_answer": "Prompt engineering, RAG, and finetuning.",
+    "context": "These techniques help adapt foundation models to specific applications."
+  },
+  {
+    "query": "What is prompt engineering?",
+    "relevant_doc_ids": ["aiDesign.pdf"],
+    "expected_answer": "The practice of designing prompts to improve model outputs.",
+    "context": "Prompt engineering influences model behavior through instructions and examples."
+  },
+  {
+    "query": "What is Retrieval-Augmented Generation (RAG)?",
+    "relevant_doc_ids": ["aiDesign.pdf"],
+    "expected_answer": "A technique that supplements a model with retrieved external information.",
+    "context": "RAG improves responses by providing relevant context during generation."
+  },
+  {
+    "query": "What is finetuning?",
+    "relevant_doc_ids": ["aiDesign.pdf"],
+    "expected_answer": "Further training a model on task-specific data.",
+    "context": "Finetuning adapts model behavior to domain-specific requirements."
+  },
+  {
+    "query": "Why is evaluation important in AI engineering?",
+    "relevant_doc_ids": ["aiDesign.pdf"],
+    "expected_answer": "It helps measure and improve application quality.",
+    "context": "Evaluation is a core part of every stage of AI application development."
+  },
+  {
+    "query": "What is perplexity?",
+    "relevant_doc_ids": ["aiDesign.pdf"],
+    "expected_answer": "A metric that measures how well a language model predicts text.",
+    "context": "Lower perplexity generally indicates better predictive performance."
+  },
+  {
+    "query": "What are embeddings?",
+    "relevant_doc_ids": ["aiDesign.pdf"],
+    "expected_answer": "Vector representations that capture semantic meaning.",
+    "context": "Embeddings are used for retrieval, similarity search, and clustering."
+  },
+  {
+    "query": "What does AI-as-a-Judge mean?",
+    "relevant_doc_ids": ["aiDesign.pdf"],
+    "expected_answer": "Using AI models to evaluate AI-generated outputs.",
+    "context": "The book discusses using models as evaluators for scalability."
+  },
+  {
+    "query": "What is comparative evaluation?",
+    "relevant_doc_ids": ["aiDesign.pdf"],
+    "expected_answer": "Comparing outputs from multiple models to rank performance.",
+    "context": "Comparative evaluation can be more reliable than absolute scoring."
+  },
+  {
+    "query": "What factors influence model selection?",
+    "relevant_doc_ids": ["aiDesign.pdf"],
+    "expected_answer": "Capability, cost, latency, and application requirements.",
+    "context": "Model choice depends on both technical and business constraints."
+  },
+  {
+    "query": "What is instruction-following capability?",
+    "relevant_doc_ids": ["aiDesign.pdf"],
+    "expected_answer": "A model's ability to follow user instructions accurately.",
+    "context": "Instruction-following is a critical evaluation criterion."
+  }
+]

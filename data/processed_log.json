@@ -7,5 +7,14 @@
       "num_parents": 2,
       "processed_at": "2026-06-09 11:16:28"
     }
+  },
+  "9abebdd89b8af99937dc91d5be8c366b7dce449dfbdcef570277604b01bcbf40": {
+    "path": "data\\raw_pdfs\\aiDesign.pdf",
+    "status": "embedded",
+    "metadata": {
+      "num_chunks": 1314,
+      "num_parents": 263,
+      "processed_at": "2026-06-10 12:03:29"
+    }
   }
 }
