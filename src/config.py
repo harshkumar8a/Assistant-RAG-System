@@ -14,7 +14,7 @@ class Settings(BaseSettings):
     
     # LangSmith settings
     langsmith_api_key: str = Field(alias="LANGSMITH_API_KEY", default="")
-    langsmith_project: str = Field(alias="LANGSMITH_PROJECT", default="red-egg-rag")
+    langsmith_project: str = Field(alias="LANGSMITH_PROJECT", default="personal-assistant")
     
     # Allow extra fields from .env to be ignored (so langchain_* vars don't crash)
     model_config = ConfigDict(

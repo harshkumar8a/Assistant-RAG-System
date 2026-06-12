@@ -1,6 +1,7 @@
 import pdfplumber
 from src.interfaces import DocumentLoader
 
+
 class PDFLoader(DocumentLoader):
     def load(self, file_path: str) -> str:
         text = ""
