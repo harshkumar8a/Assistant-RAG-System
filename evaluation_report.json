@@ -1,0 +1,154 @@
+{
+  "mode": "generation",
+  "samples": [
+    {
+      "query": "What is AI engineering?",
+      "generated_answer": "AI engineering is the process of developing and applying machine learning models to create innovative applications.",
+      "faithfulness": 0.0,
+      "answer_correctness": 0.0,
+      "insufficient_context": false
+    },
+    {
+      "query": "What are foundation models?",
+      "generated_answer": "LLMs that can be built upon for different needs",
+      "faithfulness": 0.0,
+      "answer_correctness": 0.5,
+      "insufficient_context": false
+    },
+    {
+      "query": "How does AI engineering differ from ML engineering?",
+      "generated_answer": "AI engineering differs from ML engineering in that AI engineering leverages existing foundation models to develop applications, whereas traditional ML engineering involves developing new models.",
+      "faithfulness": 0.0,
+      "answer_correctness": 0.5,
+      "insufficient_context": false
+    },
+    {
+      "query": "What is a language model?",
+      "generated_answer": "A language model encodes statistical information about one or more languages.",
+      "faithfulness": 0.0,
+      "answer_correctness": 0.0,
+      "insufficient_context": false
+    },
+    {
+      "query": "What is tokenization?",
+      "generated_answer": "The process of breaking the original text into tokens.",
+      "faithfulness": 0.0,
+      "answer_correctness": 0.0,
+      "insufficient_context": false
+    },
+    {
+      "query": "What is self-supervised learning?",
+      "generated_answer": "Self-supervised learning is a type of unsupervised machine learning where labels are inferred from the input data.",
+      "faithfulness": 0.0,
+      "answer_correctness": 0.5,
+      "insufficient_context": false
+    },
+    {
+      "query": "What is an autoregressive language model?",
+      "generated_answer": "An autoregressive language model is trained to predict the next token in a sequence, using only the preceding tokens.",
+      "faithfulness": 0.0,
+      "answer_correctness": 0.5,
+      "insufficient_context": false
+    },
+    {
+      "query": "What is a masked language model?",
+      "generated_answer": "A masked language model is trained to predict missing tokens anywhere in a sequence, using the context from both before and after the missing tokens.",
+      "faithfulness": 0.0,
+      "answer_correctness": 0.5,
+      "insufficient_context": false
+    },
+    {
+      "query": "Why are foundation models considered general-purpose?",
+      "generated_answer": "They can be built upon for different needs and mark a breakthrough from the traditional structure of AI research.",
+      "faithfulness": 0.0,
+      "answer_correctness": 0.5,
+      "insufficient_context": false
+    },
+    {
+      "query": "What are the three common model adaptation techniques?",
+      "generated_answer": "prompt engineering, retrievalaugmented generation (RAG), finetuning",
+      "faithfulness": 0.0,
+      "answer_correctness": 0.0,
+      "insufficient_context": false
+    },
+    {
+      "query": "What is prompt engineering?",
+      "generated_answer": "The process of designing and optimizing input prompts to elicit specific responses from AI models.",
+      "faithfulness": 0.0,
+      "answer_correctness": 0.0,
+      "insufficient_context": false
+    },
+    {
+      "query": "What is Retrieval-Augmented Generation (RAG)?",
+      "generated_answer": "Retrieval-Augmented Generation (RAG) is a method of generating text by retrieving relevant information from a knowledge base and then using that information to generate the final output.",
+      "faithfulness": 0.0,
+      "answer_correctness": 0.5,
+      "insufficient_context": false
+    },
+    {
+      "query": "What is finetuning?",
+      "generated_answer": "the process of adapting a model to an application by changing the model itself",
+      "faithfulness": 0.0,
+      "answer_correctness": 0.0,
+      "insufficient_context": false
+    },
+    {
+      "query": "Why is evaluation important in AI engineering?",
+      "generated_answer": "Evaluation is one of the hardest challenges of AI engineering.",
+      "faithfulness": 0.0,
+      "answer_correctness": 0.0,
+      "insufficient_context": false
+    },
+    {
+      "query": "What is perplexity?",
+      "generated_answer": "the measure of how well a model generalizes to new data",
+      "faithfulness": 0.0,
+      "answer_correctness": 0.0,
+      "insufficient_context": false
+    },
+    {
+      "query": "What are embeddings?",
+      "generated_answer": "vectors that aim to capture the meanings of the original data",
+      "faithfulness": 0.0,
+      "answer_correctness": 0.8,
+      "insufficient_context": false
+    },
+    {
+      "query": "What does AI-as-a-Judge mean?",
+      "generated_answer": "AI as a Judge refers to the use of artificial intelligence in decision-making processes, particularly in legal or judicial contexts.",
+      "faithfulness": 0.0,
+      "answer_correctness": 0.5,
+      "insufficient_context": false
+    },
+    {
+      "query": "What is comparative evaluation?",
+      "generated_answer": "Comparative evaluation is the process of comparing the performance of different models or systems to determine which one performs better in a given task.",
+      "faithfulness": 0.0,
+      "answer_correctness": 0.0,
+      "insufficient_context": false
+    },
+    {
+      "query": "What factors influence model selection?",
+      "generated_answer": "The quality of a model's response depends on the following aspects: training data recipe, model architectures and scales, and how the model is trained to align to human preference.",
+      "faithfulness": 0.0,
+      "answer_correctness": 0.0,
+      "insufficient_context": false
+    },
+    {
+      "query": "What is instruction-following capability?",
+      "generated_answer": "instruction-following capability refers to the ability of a model to understand and execute human instructions or tasks",
+      "faithfulness": 0.0,
+      "answer_correctness": 0.0,
+      "insufficient_context": false
+    }
+  ],
+  "aggregated": {
+    "avg_faithfulness": 0.0,
+    "min_faithfulness": 0.0,
+    "max_faithfulness": 0.0,
+    "avg_answer_correctness": 0.24,
+    "min_answer_correctness": 0.0,
+    "max_answer_correctness": 0.8,
+    "total_samples": 20
+  }
+}
